@@ -3,6 +3,7 @@
 Actualizado: 25 de noviembre de 2026
 
 ## Publicación
+- **Entrada única (A4):** `index.html` redirige a https://acambaro.com.mx/diagnostico-expres/ y conserva la campaña (UTM). No publicar antes del corte del 30 de diciembre de 2026: el WordPress anterior enlaza a esta página y se formaría un círculo. `aviso-privacidad.html` sigue publicado aquí sin cambios.
 - **Uso:** opción permanente de entrada para Acambaro.com.mx (desde el 25 de noviembre de 2026 ya no está ligado a ningún evento).
 - **Sitio:** https://atapia9.github.io/diagnostico-expres/
 - **Repositorio (público):** https://github.com/atapia9/diagnostico-expres
